@@ -1,5 +1,7 @@
 # anti-autoplay-restriction (firefox)
 
+> **Notice:** This extension circumvents restrictions, which may be against the T&C's of your casino, or illegal depending on your jurisdiction. Do your own research before circumventing restrictions.
+
 A browser extension that repeats a slot's spin button for a fixed number of spins, for jurisdictions where in-game autoplay is disabled.
 
 **Every run has a hard spin limit of 25, 50 or 100.** There is no unlimited mode, and the bet is never touched: it only presses the button you pick.
@@ -45,10 +47,6 @@ If it never sees the button as ready, raise **Match tolerance** under Advanced; 
 The popup names the game's studio, looking through platforms that host other studios' games (Evolution, Relax Gaming, Light & Wonder) — e.g. *Hacksaw Gaming (via Relax Gaming)*. It checks frame hostnames, studio names/codes in game URLs, and the servers the game frame loads assets from. Hidden leftover frames and lobby pages are ignored. Detection only affects the label; spinning works on any game.
 
 If a game is misdetected, open **Advanced → Frames on page**, press **Copy frame list**, and open an issue with it.
-
-## Notes
-
-This extension circumvents restrictions, which may be against the T&C's of your casino, or illegal depending on your jurisdiction. Do your own research before circumventing restrictions.
 
 ## Files
 
