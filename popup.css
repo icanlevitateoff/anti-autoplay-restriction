@@ -1,0 +1,32 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  width: 280px; margin: 0; padding: 14px;
+  background: #17102a; color: #eee; font: 13px system-ui, sans-serif;
+}
+h1 { margin: 0 0 4px; font-size: 16px; color: #c9a7ff; }
+.game { font-size: 12px; color: #aaa; margin-bottom: 10px; }
+.game.found { color: #7ee2a8; }
+section { margin-bottom: 10px; }
+.lbl { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #9a8bbb; margin-bottom: 4px; }
+.seg { display: flex; gap: 4px; }
+.seg button { flex: 1; }
+button {
+  background: #2a1d45; color: #eee; border: 1px solid #3d2b63; border-radius: 6px;
+  padding: 7px 8px; font: inherit; cursor: pointer;
+}
+button:hover:not(:disabled) { background: #352558; }
+button.active { background: #7a3cc8; border-color: #9a5cf0; }
+button:disabled { opacity: .45; cursor: default; }
+button.wide { width: 100%; margin-top: 4px; }
+button.primary { background: #7a3cc8; border-color: #9a5cf0; font-weight: 600; }
+button.primary.stop { background: #b33a4a; border-color: #d65566; }
+.progress { height: 6px; background: #2a1d45; border-radius: 3px; overflow: hidden; margin: 4px 0 8px; }
+#bar { height: 100%; width: 0; background: #9a5cf0; transition: width .2s; }
+.msg { min-height: 18px; color: #ddd; }
+details { margin-top: 8px; color: #aaa; }
+summary { cursor: pointer; font-size: 12px; }
+input[type=range] { width: 100%; }
+.hint { font-size: 11px; color: #888; }
+footer { margin-top: 10px; font-size: 11px; color: #776a92; }
+.frames { font-size: 10px; white-space: pre-wrap; word-break: break-all; color: #9a8bbb; margin: 0; user-select: text; }
