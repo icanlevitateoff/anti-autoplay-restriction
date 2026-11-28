@@ -11,6 +11,8 @@ https://begambleaware.org
 https://gamban.com
 https://gamstop.co.uk
 
+**Underage gambling is a crime and is not cool, this project does not endorse any minor taking part in gambling or gambling-adjacent activities.**
+
 ## Install (Chrome / Chromium)
 
 1. Download this branch (Code → Download ZIP) and extract it, or clone it.
