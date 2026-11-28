@@ -6,6 +6,11 @@ A browser extension that repeats a slot's spin button for a fixed number of spin
 
 **Every run has a hard spin limit of 25, 50 or 100.** There is no unlimited mode, and the bet is never touched: it only presses the button you pick.
 
+**Gambling is a risky activity, and participation will result in losses of money. This project is not responsible for your control of your gambling. If you think you have a gambling problem, please go to one of the many gambling help resources.**
+https://begambleaware.org
+https://gamban.com
+https://gamstop.co.uk
+
 ## Install (Chrome / Chromium)
 
 1. Download this branch (Code → Download ZIP) and extract it, or clone it.
