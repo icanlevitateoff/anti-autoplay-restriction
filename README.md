@@ -48,7 +48,7 @@ If a game is misdetected, open **Advanced → Frames on page**, press **Copy fra
 
 ## Notes
 
-Automated play is against most casinos' terms of service. Use it at your own risk.
+This extension circumvents restrictions, which may be against the T&C's of your casino, or illegal depending on your jurisdiction. Do your own research before circumventing restrictions.
 
 ## Files
 
